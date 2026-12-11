@@ -1,0 +1,18 @@
+/*
+  Content-Security-Policy: default-src 'self'; img-src 'self' data: https://media.valorant-api.com; media-src https://media.valorant-api.com; connect-src 'self' https://valorant-api.com; style-src 'self' 'unsafe-inline'; font-src 'self'; script-src 'self'; base-uri 'none'; frame-ancestors 'none'; form-action 'self'
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: no-referrer
+  X-Robots-Tag: noindex, nofollow
+
+/sw.js
+  Cache-Control: no-cache
+  Service-Worker-Allowed: /
+
+/app.js
+  Cache-Control: no-cache
+
+/app.css
+  Cache-Control: no-cache
+
+/icons/*
+  Cache-Control: public, max-age=604800

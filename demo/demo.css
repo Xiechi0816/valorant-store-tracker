@@ -1,0 +1,14 @@
+.demo-badge {
+  position: fixed; z-index: 60; right: 12px; bottom: calc(84px + env(safe-area-inset-bottom, 0px));
+  display: flex; align-items: center; gap: 8px;
+  padding: 6px 12px 6px 6px; border-radius: 980px;
+  background: rgba(28, 28, 30, 0.86);
+  backdrop-filter: saturate(180%) blur(20px); -webkit-backdrop-filter: saturate(180%) blur(20px);
+  color: var(--muted); font-size: 12px; line-height: 1;
+  animation: demo-in 0.6s var(--out) both 0.4s;
+}
+.demo-badge b { padding: 4px 8px; border-radius: 980px; background: var(--btn); color: #fff; font-size: 11px; letter-spacing: 0.06em; }
+.demo-badge a { color: var(--accent); text-decoration: none; font-weight: 600; }
+@media (max-width: 420px) { .demo-badge span { display: none; } }
+@media (min-width: 834px) { .demo-badge { bottom: 18px; right: 18px; } }
+@keyframes demo-in { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }

@@ -1,0 +1,10 @@
+{
+  "name": "valorant-store-tracker",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --no-warnings test/run-tests.mjs && node --no-warnings test/ui-smoke.mjs && node --no-warnings test/demo-smoke.mjs",
+    "build:demo": "node demo/build.mjs",
+    "deploy": "npx wrangler deploy"
+  }
+}

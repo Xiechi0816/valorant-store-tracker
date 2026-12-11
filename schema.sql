@@ -1,0 +1,7 @@
+CREATE TABLE IF NOT EXISTS kv (k TEXT PRIMARY KEY, v TEXT NOT NULL, updated_at INTEGER NOT NULL);
+CREATE TABLE IF NOT EXISTS stores (day TEXT PRIMARY KEY, synced_at INTEGER NOT NULL, daily TEXT NOT NULL, daily_ends INTEGER NOT NULL, night TEXT, night_ends INTEGER);
+CREATE TABLE IF NOT EXISTS wishlist (id TEXT PRIMARY KEY, skin_uuid TEXT, name_zh TEXT, name_en TEXT, weapon_zh TEXT, icon TEXT, tier TEXT, added_at INTEGER NOT NULL);
+CREATE TABLE IF NOT EXISTS notified (day TEXT NOT NULL, id TEXT NOT NULL, kind TEXT NOT NULL, PRIMARY KEY (day, id, kind));
+CREATE TABLE IF NOT EXISTS login_attempts (ip TEXT NOT NULL, at INTEGER NOT NULL);
+CREATE INDEX IF NOT EXISTS login_attempts_ip ON login_attempts (ip, at);
+CREATE TABLE IF NOT EXISTS push_subs (endpoint TEXT PRIMARY KEY, p256dh TEXT NOT NULL, auth TEXT NOT NULL, label TEXT, created_at INTEGER NOT NULL);
