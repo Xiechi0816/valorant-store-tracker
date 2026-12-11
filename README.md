@@ -7,6 +7,8 @@
 展示版不用登入，使用假資料，但跑的是跟正式版完全相同的介面程式。
 
 ![商店頁](docs/screenshots/store.png)
+![夜市](docs/screenshots/night.png)
+![玩家查詢](docs/screenshots/player.png)
 
 ## 功能
 
